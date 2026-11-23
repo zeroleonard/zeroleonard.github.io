@@ -7,6 +7,7 @@ export interface Publication {
   highlight?: 'Oral' | 'Poster';
   role: string;
   arxiv?: string;
+  doi?: string;
   dataset?: string;
   image: string;
   imageSize: { w: number; h: number };
@@ -53,10 +54,11 @@ export const publications: Publication[] = [
     authors: 'Junxian Wu*, Chenghan Fu*, Zhanheng Nie*, Daoze Zhang*, et al.',
     venue: 'ACM MM 2026',
     year: 2026,
-    status: 'Accepted',
+    status: 'Published',
     highlight: 'Poster',
     role: 'Co-first author',
     arxiv: 'https://arxiv.org/abs/2604.00513',
+    doi: 'https://doi.org/10.1145/3767308.3835126',
     image: '/assets/projects/moon3.png',
     imageSize: { w: 6130, h: 4101 },
     tldr: {
