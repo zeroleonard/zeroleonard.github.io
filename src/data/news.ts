@@ -9,6 +9,14 @@ export const news: NewsItem[] = [
     date: 'Nov. 2026',
     type: 'Research',
     content: {
+      en: '<b>MOON3.0</b> officially published in the proceedings of <b>ACM Multimedia 2026</b>. <a href="https://doi.org/10.1145/3767308.3835126" target="_blank" rel="noopener noreferrer">DOI</a>',
+      zh: '<b>MOON3.0</b> 正式发表于 <b>ACM Multimedia 2026</b> 论文集。<a href="https://doi.org/10.1145/3767308.3835126" target="_blank" rel="noopener noreferrer">DOI</a>'
+    }
+  },
+  {
+    date: 'Nov. 2026',
+    type: 'Research',
+    content: {
       en: '<b>1 patent</b> granted',
       zh: '<b>1 项专利</b>获授权'
     }
